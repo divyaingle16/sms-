@@ -1,0 +1,19 @@
+message,label,intent
+"Your bank account needs verification. Please verify immediately.",spam,bank
+"Your OTP is required to complete the transaction.",spam,otp
+"Congratulations! You have won a prize. Claim your reward.",spam,prize
+"Get an instant personal loan with easy approval.",spam,loan
+"You are selected for a job opportunity. Apply now.",spam,job
+"Your parcel delivery is pending. Check the delivery details.",spam,delivery
+"Your account will be blocked today. Verify your details immediately.",spam,bank
+"Click the link to claim your reward now.",spam,prize
+"Send your OTP to complete the verification.",spam,otp
+"Your bank account has a problem. Verify your account now.",spam,bank
+"Do not share your OTP with anyone.",ham,normal
+"Your class starts at 10 AM tomorrow.",ham,normal
+"Please submit your assignment before Friday.",ham,normal
+"Your meeting is scheduled for tomorrow.",ham,normal
+"Can you call me when you are free?",ham,normal
+"Happy birthday! Have a great day.",ham,normal
+"Please bring your notebook to class tomorrow.",ham,normal
+"Your project presentation is scheduled tomorrow.",ham,normal
