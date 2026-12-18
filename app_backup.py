@@ -4,7 +4,7 @@ import joblib
 app = Flask(__name__)
 
 # Load ML Model
-model = joblib.load("models/spam_model.pkl")
+model = joblib.load("spam_model.pkl")
 
 
 # -----------------------------
